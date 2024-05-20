@@ -2,6 +2,32 @@
 
 Here are some common questions opsu! players may ask. Feel free to add new ones below at any time!
 
+## Beatmaps
+
+### What beatmaps are supported?
+
+opsu! currently support *only* osu!standard mode beatmaps. So maps of other modes won't appear in the song selection screen.
+
+For Aspire maps, I've attempted to prevent some uncritical errors from showing up. If opsu! crashes, please create a discussion thread with the log and beatmap link attached.
+
+### I can't download beatmaps!
+
+opsu! use beatmap *mirrors* to download beatmaps in-game. So when the beatmap download list indicates an error:
+
+- Check your Internet connection. And make sure the `OpenJDK Runtime Library` (depending on your version of JRE, the name may vary) application is whitelisted by the system firewall.
+- Switch to other mirrors using the dropdown menu. Currently we have four or five mirrors at your choice.
+- Download beatmaps manually.
+
+## Skinning
+
+### My skin seems weird!
+
+Due to the image applying mechanisms of opsu!, the behavior and interface might be different from osu!.
+
+As far as I know, opsu! uses an old version of skin, so some of the elements (like hit object animations) won't work properly.
+
+I've planned to fix this later, so just wait 😉 
+
 ## About
 
 ### Is this repo relevant to others?
@@ -28,7 +54,7 @@ You can take a look at the [issues list](https://github.com/clonewith/opsu/issue
 
 Yes I've said that before. 😃 That's because some of opsu!'s dependencies are outdated (compared to new versions of Java).
 
-I'm planning a full cleanup and rewrite of the basic framework, to unite module usage and improve playing experience. It's still on my backlog, refer to [#21](https://github.com/clonewith/opsu/issues/) for details.
+I'm planning a full cleanup and rewrite of the basic framework, to unite module usage and improve playing experience. It's still on my backlog, refer to [#21](https://github.com/clonewith/opsu/issues/21) for details.
 
 ### Can I play this on Android/iOS devices?
 
@@ -39,3 +65,13 @@ Support for mobile devices may be implemented in the next iteration of opsu!, se
 ## Platform specific
 
 Nearly all of these questions are found from itdelatrisu/opsu and fluddokt/opsu (the Android port). They can help solve part of your existing problems.
+
+### Android
+
+#### I can't play opsu! The screen is blankly white!
+
+Android ports of opsu! target at older versions of Android and need you to give permissions:
+
+- Storage
+
+Yes that's all! On my Redmi device a permission setting window may appear, and you need to turn the corresponding switch *on*.
