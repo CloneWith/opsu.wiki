@@ -24,3 +24,18 @@ This repo is independently maintained by myself currently, and I have a lot to d
 
 You can take a look at the [issues list](https://github.com/clonewith/opsu/issues) for scheduled development.
 
+### You said to migrate it to LWJGL3!
+
+Yes I've said that before. 😃 That's because some of opsu!'s dependencies are outdated (compared to new versions of Java).
+
+I'm planning a full cleanup and rewrite of the basic framework, to unite module usage and improve playing experience. It's still on my backlog, refer to [#21](https://github.com/clonewith/opsu/issues/) for details.
+
+### Can I play this on Android/iOS devices?
+
+I'm sorry but currently I don't provide support for mobile devices. You can still use other forks (like fluddokt/opsu).
+
+Support for mobile devices may be implemented in the next iteration of opsu!, see above.
+
+## Platform specific
+
+Nearly all of these questions are found from itdelatrisu/opsu and fluddokt/opsu (the Android port). They can help solve part of your existing problems.
