@@ -33,7 +33,7 @@ opsu! shows skins by their names and authors provided in the `skin.ini` file ins
 Upon first run, opsu! will create the following files and directories under the executable.
 
 > [!NOTE]
-> Depending on the version of opsu!, the directory structure may vary.
+> Depending on the version of opsu!, the directory structure may vary and is **subject to change**.
 
 > [!WARNING]
 > These files are all important or useful, for playing the game and reporting problems. Think twice before you delete or move them.
@@ -47,7 +47,7 @@ Upon first run, opsu! will create the following files and directories under the 
 - `Songs/`: The beatmap directory (not used if an osu! installation is detected). The parser searches all of its subdirectories for .osu files to load.
 - `Skins/`: The skins directory. Each skin must be placed in a folder within this directory. Any game resource (in `res/`) can be skinned by placing a file with the same name in a skin folder. Skins can be selected in the options menu.
 - `Replays/`: The replay directory. Replays of each completed game are saved as .osr files, and can be viewed at a later time or shared with others.
-- `Import/`: The import directory. All beatmap packs (.osz) and skin packs (.osk) are unpacked to the proper location.  All replays (.osr) are moved to the replay directory, and their scores saved to the scores database.
+- `Import/`: The import directory. All beatmap packs (.osz) and skin packs (.osk) are unpacked to the proper location. All replays (.osr) are moved to the replay directory, and their scores saved to the scores database.
 - `Screenshots/`: The screenshot directory. Screenshots can be taken by pressing the F12 key.
 - `Natives/`: The native libraries directory. (If exists)
 - `Temp/`: The temporary files directory.  Deleted when opsu! exits. (If exists)
